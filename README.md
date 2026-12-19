@@ -1,125 +1,69 @@
-<div align="center">
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=pratham-gupta610"><img src="https://www.gitskins.com/api/section/hero?username=pratham-gupta610&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213014386%3Fv%3D4" alt="pratham-gupta610 hero visual" /></a>
+</p>
 
-<!--- HERO --->
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0D14,40:1E0A3C,100:4C1D95&height=300&section=header&text=PRATHAM%20GUPTA&fontSize=62&fontColor=A78BFA&animation=fadeIn&fontAlignY=38&desc=Systems%20programmer.%20Performance%20-%20oriented.%20Rust%20enthusiast.&descAlignY=58&descSize=18&descColor=6D6D8A&descAlign=50" />
+<p align="center"><b>Pratham Gupta</b> · Frontend or full-stack engineer<br/><sub>Systems programming enthusiast focused on Rust, networking, and performance.
+Building low-level tools while learning scalable backend and cloud systems.</sub></p>
 
+<p align="center"><a href="https://github.com/pratham-gupta610">GitHub</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
 <br/>
 
-<!-- TYPING SVG -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1200&color=7C3AED&center=true&vCenter=true&width=700&lines=Writing+eBPF+programs+in+Rust+with+Aya;XDP+packet+processing+%40+wire+speed;1BRC+%E2%80%94+1+billion+rows%2C+3.2+seconds;Lock-free+data+structures+%7C+SIMD+%7C+mmap;The+kernel+is+just+code+you+haven't+read+yet" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=pratham-gupta610&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213014386%3Fv%3D4" alt="pratham-gupta610 projects visual" />
+</p>
 
-</div>
+- [one_brc_rust](https://github.com/Pratham-gupta610/one_brc_rust) · ★ 1 — High-performance 1 Billion Row Challenge implementation in Rust (3.2s) using mmap, SIMD, custom hash
+- [Notes_CLI](https://github.com/Pratham-gupta610/Notes_CLI) · ★ 1 — A Rust-based terminal Notes Manager featuring hierarchical CLI menus, note versioning, rollback supp
+- [HACKATHON](https://github.com/Pratham-gupta610/HACKATHON) · ★ 1
+- [1st_year_Projects](https://github.com/Pratham-gupta610/1st_year_Projects) · ★ 1 — “This repository will contain my first-year programming projects and practice codes. It includes imp
+- [FluxDrop](https://github.com/Pratham-gupta610/FluxDrop) · ★ 1
+- [Pratham-gupta610](https://github.com/Pratham-gupta610/Pratham-gupta610) · ★ 0
 
----
+</details>
 
-```
-$ uname -a && whoami --verbose
-Linux systems 6.x #1 SMP PREEMPT Rust — not garbage collected
-pratham :: CS undergrad | systems programmer | kernel curious
-```
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-I write software where performance isn't a feature — it's the contract. Currently deep in **eBPF/XDP** territory, building network observability tooling from the kernel up. I care about what happens below the abstraction layer.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=pratham-gupta610&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213014386%3Fv%3D4" alt="pratham-gupta610 stack visual" />
+</p>
 
-<div align="center">
+</details>
 
-| 🦀 Low-level Systems | ⚡ eBPF / XDP | 🔒 Lock-free Data Structures |
-|:---:|:---:|:---:|
-| ![](https://img.shields.io/badge/-Rust-7C3AED?style=flat-square&logo=rust&logoColor=white) | ![](https://img.shields.io/badge/-eBPF-9333EA?style=flat-square&logoColor=white) | ![](https://img.shields.io/badge/-Atomics-C026D3?style=flat-square&logoColor=white) |
-| **🚀 SIMD & Performance** | **🌐 Backend Architecture** | **☁️ Cloud Infrastructure** |
-| ![](https://img.shields.io/badge/-AVX2-7C3AED?style=flat-square&logoColor=white) | ![](https://img.shields.io/badge/-Distributed_Systems-9333EA?style=flat-square&logoColor=white) | ![](https://img.shields.io/badge/-Cloud_Native-C026D3?style=flat-square&logoColor=white) |
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-</div>
+<b>6</b> public repositories, <b>5</b> stars, <b>68</b> contributions in the last year, a longest streak of <b>3</b> days and <b>9</b> followers.
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=pratham-gupta610&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213014386%3Fv%3D4" alt="pratham-gupta610 stats visual" />
+</p>
 
-## 🔭 Currently Building
+</details>
 
-<table>
-<tr>
-<td width="12px"><img src="https://img.shields.io/badge/●-10B981?style=flat-square" /></td>
-<td><strong>eBPF Network Telemetry Engine</strong> &nbsp;<code>in progress</code></td>
-</tr>
-</table>
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
-> A production-grade **eBPF packet analyzer** built in Rust using **Aya** and **Tokio** — attaching XDP programs at the NIC driver level for zero-copy packet inspection, per-flow telemetry, and anomaly detection. This is not a toy.
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=pratham-gupta610&theme=neon" alt="pratham-gupta610 contribution activity" />
+</p>
 
-```
-Architecture
-├── XDP layer        — kernel-side eBPF programs (Aya)  
-├── Perf event ring  — kernel→userspace data pipeline  
-├── Async runtime    — Tokio-based userspace processing  
-├── Flow tracking    — per-connection state machine  
-├── Anomaly engine   — [WIP] statistical detection  
-└── Observability    — [WIP] metrics export + tracing
-```
+</details>
 
-**Stack:** `Rust` · `Aya` · `Tokio` · `XDP` · `eBPF` · `Linux kernel`
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
-----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=pratham-gupta610&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F213014386%3Fv%3D4" alt="pratham-gupta610 social visual" />
+</p>
 
-## 🚀 Projects
+</details>
 
-| Project | What it does | Stack |
-|---|---|---|
-| **1BRC in Rust** | 1 billion rows parsed in **3.2s** — `mmap` + AVX2 SIMD + branchless parsing + custom open-addressed hash table | `Rust` `AVX2` `SIMD` |
-| **Hospitell** <br/><sub>(group project)</sub> | Real-time emergency hospital dispatch and coordination system | `Node.js` `MongoDB` |
-| **Notes CLI** | Terminal-based notes manager with ANSI UI, hierarchical menu system, and custom storage format | `Rust` |
-| **Bankist Website** | Interactive banking UI with animations, lazy loading, and DOM manipulation | `JavaScript` `HTML` `CSS` |
-| **URL Shortener** | URL shortening service with redirect handling and link management | `Node.js` `Express` |
-
----
-
-## ⚙️ Stack
-
-**Low-level & Systems**
-
-![Rust](https://img.shields.io/badge/Rust-0D0D14?style=for-the-badge&logo=rust&logoColor=A78BFA)
-![C](https://img.shields.io/badge/C-0D0D14?style=for-the-badge&logo=c&logoColor=A78BFA)
-![C++](https://img.shields.io/badge/C++-0D0D14?style=for-the-badge&logo=cplusplus&logoColor=A78BFA)
-![eBPF](https://img.shields.io/badge/eBPF-0D0D14?style=for-the-badge&logoColor=A78BFA)
-![Linux](https://img.shields.io/badge/Linux-0D0D14?style=for-the-badge&logo=linux&logoColor=A78BFA)
-![Bash](https://img.shields.io/badge/Bash-0D0D14?style=for-the-badge&logo=gnubash&logoColor=A78BFA)
-
-**Backend & Infra**
-
-![JavaScript](https://img.shields.io/badge/JavaScript-0D0D14?style=for-the-badge&logo=javascript&logoColor=A78BFA)
-![Express](https://img.shields.io/badge/Express-0D0D14?style=for-the-badge&logo=express&logoColor=A78BFA)
-![Node.js](https://img.shields.io/badge/Node.js-0D0D14?style=for-the-badge&logo=node.js&logoColor=A78BFA)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D0D14?style=for-the-badge&logo=postgresql&logoColor=A78BFA)
-![MongoDB](https://img.shields.io/badge/MongoDB-0D0D14?style=for-the-badge&logo=mongodb&logoColor=A78BFA)
-![Redis](https://img.shields.io/badge/Redis-0D0D14?style=for-the-badge&logo=redis&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-0D0D14?style=for-the-badge&logo=docker&logoColor=A78BFA)
-![AWS](https://img.shields.io/badge/AWS-0D0D14?style=for-the-badge&logo=amazonaws&logoColor=A78BFA)
-
----
-
-## 📊 Most Used Languages
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pratham-gupta610&layout=compact&hide_border=true&bg_color=0D0D14&title_color=A78BFA&text_color=E2E8F0&langs_count=8&cache_seconds=300" />
-</div>
-
----
-
-## 📈 Activity
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pratham-gupta610&theme=tokyo-night&hide_border=true&bg_color=0D0D14&color=A78BFA&line=7C3AED&point=10B981" />
-</div>
-
----
-
-## 🌐 Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D0D14?style=for-the-badge&logo=linkedin&logoColor=A78BFA)](https://www.linkedin.com/in/pratham-gupta-430315368)
-[![GitHub](https://img.shields.io/badge/GitHub-0D0D14?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/Pratham-gupta610)
-
-</div>
-
----
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:0D0D14&height=100&section=footer&reversal=true" />
-</div>
+<p align="center"><sub>Pratham Gupta · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=pratham-gupta610">GitSkins</a></sub></p>
